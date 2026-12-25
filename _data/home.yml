@@ -15,7 +15,7 @@ en:
   coauthors_prefix: "With"
   and_word: "and"
   cv: "Curriculum vitae"
-  cv_line: "Most recent CV, updated April 2026."
+  cv_line: "Most recent CV, updated December 2026."
   cv_button: "Download CV (PDF)"
   language: "Language"
 
@@ -36,6 +36,6 @@ es:
   coauthors_prefix: "Con"
   and_word: "y"
   cv: "Currículum"
-  cv_line: "CV más reciente, actualizado en abril de 2026."
+  cv_line: "CV más reciente, actualizado en diciembre de 2026."
   cv_button: "Descargar CV (PDF)"
   language: "Idioma"
